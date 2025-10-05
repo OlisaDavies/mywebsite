@@ -1,0 +1,16 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "gh-pages -d dist"
+  },
+  "author": "",
+  "license": "ISC",
+  "homepage": "https://OlisaDavies.github.io/mywebsite",
+  "keywords": [],
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
